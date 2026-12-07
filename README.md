@@ -4,8 +4,6 @@
 - 🚀 FullStack Web Developer.
 - 📫 Feel free to reach me in any of the medias linked below!
 
----
-
 <!--
 - 🔭 I’m currently working on ...
 -->
