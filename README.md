@@ -1,8 +1,6 @@
 ## Hi there! 🖖
-### I'm Giovanni Marcatto!
 
-- 😄 Pronouns: He/His.
-- 🌱 Age: 26.
+- 🌱 Age: 29.
 - 🚀 FullStack Web Developer.
 - 📫 Feel free to reach me in any of the medias linked below!
 
